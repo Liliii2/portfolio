@@ -1,0 +1,12 @@
+/* Alap stílusok */
+body { font-family: 'Segoe UI', sans-serif; line-height: 1.6; color: #333; }
+.portfolio-header { text-align: center; padding: 50px 20px; background: #f4f4f4; }
+.links { display: flex; justify-content: center; gap: 20px; padding: 20px; }
+.card { border: 1px solid #ddd; padding: 20px; border-radius: 8px; min-width: 200px; }
+.card a { display: block; margin-top: 10px; color: #007bff; text-decoration: none; }
+.cv-container { display: flex; justify-content: center; gap: 40px; text-align: center; }
+.cv-box img { border: 1px solid #ccc; margin-bottom: 10px; }
+.cv-box a {
+    display: block;
+    margin-bottom: 10px; /* kis térköz az image előtt */
+}
